@@ -26,7 +26,7 @@
     },
     "PRHN|259352|20261217| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
-      "time": "10:55 AM",
+      "time": "11:00 AM",
       "date": "20261217",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
@@ -80,6 +80,14 @@
       "price": "400.00",
       "status": "0"
     },
+    "PRHN|260060|20261217| EXECUTIVE + 3D Glass": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 PM",
+      "date": "20261217",
+      "cat": " EXECUTIVE + 3D Glass",
+      "price": "325.00",
+      "status": "0"
+    },
     "PRHN|259083|20261217| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:20 PM",
@@ -94,6 +102,14 @@
       "date": "20261217",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
+      "status": "0"
+    },
+    "PRHN|259272|20261217|GOLD + 3D GlassL": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:35 PM",
+      "date": "20261217",
+      "cat": "GOLD + 3D GlassL",
+      "price": "400.00",
       "status": "0"
     }
   },
